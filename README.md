@@ -13,10 +13,12 @@
 
 ## 安装（普通用户）
 
-直接运行安装包，无需任何依赖环境：
+Windows 用户直接下载安装包，无需任何依赖环境：
 
-- **安装版**：运行 `Token透明度测试工具_1.0.0_x64-setup.exe`，按向导完成安装
-- **便携版**：直接双击 `Token透明度测试工具.exe` 运行，无需安装
+**📥 下载地址：[GitHub Releases v1.0.0](https://github.com/linpan4399-code/tokenTransparency/releases/tag/v1.0.0)**
+
+- **安装版**（推荐）：下载 `TokenTransparencyTool_1.0.0_x64-setup.exe`，运行向导完成安装
+- **便携版**：下载 `token_transparency_tool_portable.exe`，免安装，直接双击运行
 
 ## 使用方法
 
@@ -87,10 +89,12 @@ A desktop application for testing and analyzing token usage across different LLM
 
 ## Installation (End Users)
 
-No dependencies required — just run the installer:
+Windows users can download directly — no dependencies required:
 
-- **Installer**: Run `Token透明度测试工具_1.0.0_x64-setup.exe` and follow the wizard
-- **Portable**: Double-click `Token透明度测试工具.exe` directly — no installation needed
+**📥 Download: [GitHub Releases v1.0.0](https://github.com/linpan4399-code/tokenTransparency/releases/tag/v1.0.0)**
+
+- **Installer** (recommended): Download `TokenTransparencyTool_1.0.0_x64-setup.exe` and follow the wizard
+- **Portable**: Download `token_transparency_tool_portable.exe` — no installation needed, just double-click
 
 ## Usage
 
